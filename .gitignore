@@ -1,0 +1,29 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Media & Temp Outputs
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+output/
+tmp/
